@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manimaran P — Portfolio</title>
+  <meta name="description" content="Portfolio of Manimaran P — Python (Django) developer and MCA graduate, projects in ML and IoT." />
+  <style>
+    :root{
+      --bg:#0f0f1f; --card:#1a1a2e; --muted:#a0aec0; --text:#f8f9fc;
+      --brand:#ff7eb3; --accent:#7afcff; --highlight:#fbd38d; --alt:#b794f4;
+      --ring:rgba(122,252,255,.35);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Noto Sans",sans-serif;background:linear-gradient(180deg,var(--bg),#151528);color:var(--text)}
+    a{color:var(--accent);text-decoration:none;transition:.2s}
+    a:hover{text-decoration:underline;color:var(--highlight)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:linear-gradient(90deg,#1a1a2e,#2d2d44);backdrop-filter:blur(8px);border-bottom:2px solid var(--brand);z-index:10}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .nav-links{display:flex;gap:18px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid transparent;border-radius:999px;background:var(--alt);color:#fff;text-decoration:none;font-weight:500;transition:.3s}
+    .btn:hover{background:var(--brand);box-shadow:0 0 10px var(--ring)}
+    .btn.brand{background:linear-gradient(90deg,var(--brand),var(--highlight));color:#111}
+    .btn.brand:hover{filter:brightness(1.1);box-shadow:0 0 15px var(--ring)}
+
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:48px 0}
+    .chip{display:inline-block;padding:6px 10px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:14px;background:rgba(122,252,255,.1)}
+    h1{font-size:44px;line-height:1.15;margin:10px 0 12px;background:linear-gradient(90deg,var(--brand),var(--highlight),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .subtitle{color:var(--muted);margin:0 0 18px}
+    .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:linear-gradient(135deg,var(--card),#232344);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px;transition:.3s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+    .avatar{aspect-ratio:1/1;border-radius:18px;background:linear-gradient(135deg,#4facfe,#00f2fe);display:grid;place-items:center;overflow:hidden}
+
+    section{padding:18px 0 8px;margin:28px 0}
+    section h2{font-size:26px;margin:0 0 12px;color:var(--highlight)}
+    .grid{display:grid;gap:16px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid transparent;border-radius:999px;font-size:15px;background:linear-gradient(90deg,var(--accent),var(--brand));color:#111;font-weight:500}
+    .muted{color:var(--muted)}
+    .kvs{display:grid;grid-template-columns:140px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+    .kvs:last-child{border-bottom:none}
+
+    footer{padding:30px 0;color:var(--muted);text-align:center}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr;}
+      .grid.cols-3{grid-template-columns:1fr 1fr}
+      .grid.cols-2{grid-template-columns:1fr}
+    }
+    @media (max-width: 560px){
+      h1{font-size:34px}
+      .grid.cols-3{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <strong style="color:var(--highlight)">Manimaran&nbsp;P</strong>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#certs">Certificates</a>
+          <a href="#contact">Contact</a>
+          <a class="btn" href="sandbox:/mnt/data/Mani-cv (2).pdf" download>Download Résumé</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="chip">MCA • Python (Django) • SQL • HTML/CSS</span>
+        <h1>Hi, I’m Manimaran — Passionate Developer</h1>
+        <p class="subtitle">I build clean, efficient web apps and data-driven projects. Seeking a challenging role in a growth-oriented IT environment.</p>
+        <div class="hero-cta">
+          <a class="btn brand" href="#contact">Hire Me</a>
+          <a class="btn" href="https://linkedin.com/in/mani-maran-4086b6325" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:maranhindusthan1234@gmail.com">Email</a>
+        </div>
+      </div>
+      <div class="card avatar" aria-label="Profile image placeholder">
+        <svg width="120" height="120" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" stroke="white" opacity=".7"/>
+          <path d="M4 20c0-4 4-6 8-6s8 2 8 6" stroke="white" opacity=".7"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="card">
+        <p>Passionate developer eager to contribute to modern teams while staying current with evolving technologies. Committed to delivering real impact and growing a strong professional career.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>Red Wine Quality Prediction (ML)</h3>
+          <p class="muted">Built models (Decision Trees, Random Forest, SVM) to predict wine quality from physicochemical features. Implemented preprocessing, feature selection, and thorough model evaluation.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+            <span class="pill">Python</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">Scikit‑learn</span>
+            <span class="pill">ML</span>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Soil Moisturizer — Smart Irrigation (IoT)</h3>
+          <p class="muted">Automated system to maintain optimal soil moisture using sensors and control logic. Useful for smart farming, gardens, and greenhouses; reduces water usage and manual effort.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+            <span class="pill">IoT</span>
+            <span class="pill">Sensors</span>
+            <span class="pill">Embedded</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>UI Technologies</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Programming</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="pill">Python</span>
+            <span class="pill">Django</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Database</h3>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="pill">SQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <div class="kvs"><strong>MCA</strong><span>Karpagam College of Engineering, Coimbatore — 2025</span></div>
+        <div class="kvs"><strong>B.Sc Computer Science</strong><span>Hindusthan College of Arts and Science, Coimbatore — 2023</span></div>
+        <div class="kvs"><strong>HSC</strong><span>Sri Sowdambika Convent Matric. Hr. Sec. School, Aruppukottai — 2020</span></div>
+        <div class="kvs"><strong>SSLC</strong><span>SBK Boys Higher Secondary School, Aruppukottai — 2018</span></div>
+      </div>
+    </section>
+
+    <section id="certs">
+      <h2>Certificates</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Advanced Diploma in Python Programming</h3>
+          <p class="muted">Big Cyber Informatics — Xplore IT Corp</p>
+        </div>
+        <div class="card">
+          <h3>B.Sc CS with AI (IBM Association)</h3>
+          <p class="muted">Specialization in Artificial Intelligence in association with IBM</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <div class="grid cols-2">
+          <div>
+            <p><strong>Based in:</strong> Aruppukottai, India</p>
+            <p><strong>Email:</strong> <a href="mailto:maranhindusthan1234@gmail.com">maranhindusthan1234@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:9344317154">9344317154</a></p>
+            <p><strong>LinkedIn:</strong> <a target="_blank" rel="noopener" href="https://linkedin.com/in/mani-maran-4086b6325">mani-maran-4086b6325</a></p>
+          </div>
+          <form onsubmit="event.preventDefault(); alert('Thanks! I will get back to you soon.');">
+            <div class="grid">
+              <input class="card" style="padding:12px" required placeholder="Your name" />
+              <input class="card" style="padding:12px" type="email" required placeholder="Your email" />
+              <textarea class="card" style="padding:12px;min-height:110px" required placeholder="Your message"></textarea>
+              <button class="btn brand" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container" style="padding:0">
+        <p>© <span id="year"></span> Manimaran P. Built with colourful CSS.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
